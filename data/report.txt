@@ -1,0 +1,6 @@
+Total slots: 5
+Occupied slots: 5
+Free slots: 0
+Total recorded entries: 6
+Exited entries: 1
+Active vehicles: 5
