@@ -1,123 +1,143 @@
-# Vehicle Parking Management System
+# 🚗 Vehicle Parking Management System
 
-A Java-based console application for managing vehicle parking operations, including vehicle entry and exit, parking-slot availability, parking records, and basic reports.
+A Java-based console application designed to simplify vehicle parking operations by managing parking slots, vehicle entries, exits, parking history, and reports.
 
-## Overview
+---
 
-The **Vehicle Parking Management System** is designed to make day-to-day parking operations easier to manage. It provides a simple menu-driven interface to handle two-wheelers and four-wheelers, track occupied and available slots, and maintain parking information.
+## 📌 Project Overview
 
-This project is developed as a Java console application and is intended to demonstrate core Java programming and object-oriented programming concepts.
+The **Vehicle Parking Management System** is a standalone Java application developed to manage parking operations in an organized and efficient manner.
 
-## Features
+The application supports two-wheeler and four-wheeler parking, tracks vehicle entry and exit details, displays parking slot availability, and maintains parking records using file handling.
 
-- **Vehicle Entry:** Register a vehicle when it enters the parking area.
-- **Vehicle Exit:** Process a vehicle's exit from the parking area.
-- **Vehicle Categories:** Support for two-wheelers and four-wheelers.
-- **Slot Availability:** View available and occupied parking slots.
-- **Parking Records:** Maintain vehicle parking details and history.
-- **Reports:** Display parking information through simple console reports.
-- **Menu-Driven Interface:** Navigate the application using console options.
+This project demonstrates practical implementation of Java Object-Oriented Programming (OOP) principles, modular programming, and file handling.
 
-## Technology Stack
+## ✨ Key Features
 
-| Technology | Purpose |
-|---|---|
-| Java | Application development |
-| JDK | Java compilation and execution |
-| Console | User interaction |
+- **Vehicle Entry Management:** Record incoming vehicle details.
+- **Multiple Vehicle Categories:** Supports two-wheelers and four-wheelers.
+- **Parking Slot Management:** View parking slot availability.
+- **Vehicle Exit Management:** Manage vehicle exit operations.
+- **Parking History:** Maintain records of previously parked vehicles.
+- **Reports:** Generate and maintain parking reports.
+- **File-Based Storage:** Store parking information using text files.
+- **Console-Based Interface:** Simple menu-driven application.
 
-## Project Structure
+## 🛠️ Technologies Used
 
-The source-code structure may vary as the project develops. A typical Java project can be organized as follows:
+| Technology                  | Purpose                                    |
+| --------------------------- | ------------------------------------------ |
+| Java                        | Core application development               |
+| Object-Oriented Programming | Application design and structure           |
+| Java File Handling          | Persistent data storage                    |
+| IntelliJ IDEA               | Development environment                    |
+| Git & GitHub                | Version control and source code management |
+
+## 📂 Project Structure
 
 ```text
 VehicleParkingManagementSystem/
+│
 ├── src/
-│   └── ... Java source files
-├── README.md
-└── .gitignore
+│   └── com/
+│       └── tharun/
+│           └── parking/
+│               ├── Main.java
+│               ├── FileManager.java
+│               ├── ParkingEntry.java
+│               ├── ParkingService.java
+│               ├── ParkingStatus.java
+│               ├── TwoWheelerEntry.java
+│               └── FourWheelerEntry.java
+│
+├── data/
+│   ├── entries.txt
+│   └── report.txt
+│
+├── .gitignore
+└── README.md
 ```
 
-## Getting Started
+## ⚙️ Prerequisites
 
-### Prerequisites
+Before running the application, make sure you have:
 
-- Java Development Kit (JDK) installed
-- An IDE such as IntelliJ IDEA, Eclipse, or Visual Studio Code, or a terminal
+- Java Development Kit (JDK 21 or compatible version)
+- IntelliJ IDEA or another Java IDE
 - Git (optional, for cloning the repository)
 
-Check that Java is installed:
+## 🚀 Getting Started
 
-```bash
-java -version
-javac -version
-```
-
-### Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/KTharunKumar07/VehicleParkingManagementSystem.git
-cd VehicleParkingManagementSystem
 ```
 
-### Compile and Run
+### 2. Open the Project
 
-Once the Java source files have been added, compile the application's entry-point class and run it.
+- Open IntelliJ IDEA.
+- Select **Open**.
+- Choose the cloned project folder.
+- Configure your JDK.
 
-For a single-file project:
+### 3. Run the Application
 
-```bash
-javac Main.java
-java Main
+Navigate to:
+
+```text
+src/com/tharun/parking/Main.java
 ```
 
-If the project uses packages or multiple classes, compile and run it using the package structure and main class configured in your project.
+Right-click `Main.java` and select **Run 'Main.main()'**.
 
-> **Note:** Replace `Main.java` with the actual entry-point file name if it is different.
+### 4. Use the Application
 
-## Application Workflow
+Follow the menu displayed in the console to manage vehicle parking operations.
 
-1. Start the application.
-2. Select an option from the console menu.
-3. Register a vehicle when it enters.
-4. Check parking-slot availability.
-5. Record the vehicle's exit when it leaves.
-6. View parking records or reports when required.
+## 🧠 Java Concepts Implemented
 
-## Concepts Demonstrated
+This project demonstrates the practical use of:
 
-This project can demonstrate the following Java concepts, depending on the implementation:
-
-- Classes and objects
+- Classes and Objects
 - Encapsulation
-- Conditional statements and loops
-- Methods
-- Arrays or collections
-- Object-oriented program design
-- Input handling
+- Inheritance
+- Polymorphism
+- Abstraction
+- Method Implementation
+- File Handling
+- Exception Handling
 
-## Future Enhancements
+## 💾 Data Storage
 
-- Calculate parking fees based on parking duration.
-- Store parking records permanently using a database.
-- Add search functionality using vehicle registration numbers.
-- Generate daily and monthly parking reports.
-- Add a graphical user interface.
-- Introduce login and role-based access for administrators.
+The application uses text files for storing parking information.
 
-## Learning Outcomes
+- `entries.txt` – Vehicle entry records.
+- `report.txt` – Parking report information.
 
-- Applying Java fundamentals to a practical problem.
-- Organizing application logic into manageable components.
-- Understanding vehicle-entry and vehicle-exit workflows.
-- Practicing problem-solving and object-oriented programming.
+The `data` directory is included in the project repository.
 
-## Author
+## 🎯 Project Objectives
 
-**K. Tharun Kumar**
+- Develop practical Java programming skills.
+- Understand Object-Oriented Programming concepts.
+- Implement file handling for data persistence.
+- Build a modular and maintainable application.
+- Apply programming concepts to a real-world parking management scenario.
+
+## 👨‍💻 Author
+
+**Tharun Kumar**
 
 - GitHub: [@KTharunKumar07](https://github.com/KTharunKumar07)
+- Project Repository: [Vehicle Parking Management System](https://github.com/KTharunKumar07/VehicleParkingManagementSystem)
 
-## License
+---
 
-This project is currently intended for learning and educational purposes. A license can be added if the project is distributed for reuse.
+## 📄 License
+
+This project is developed for educational and learning purposes.
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository and provide feedback.
